@@ -24,6 +24,7 @@ Usage:
 
 Holding right-click and dragging the mouse changes the camera rotation.  
 Holding left-click and dragging the mouse changes the camera position.  
+The mouse-wheel changes the displacement speed.  
 A, S, W, D, R, F changes the camera position.  
 Q, E, Z, C, changes the camera rotation.  
 Spacenav controls are a work in progress (this makes use of <a href="https://github.com/EndPointCorp/lg-peruse-a-rue/">spacenav-emitter</a>)

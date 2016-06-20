@@ -1,4 +1,4 @@
-# LG-Potree - Liquid Galaxy Enabled WebGL Pointcloud Viewer
+# LG-Potree - Cloud Point Visualization for Liquid Galaxy
 
 An adaptation of <a href="http://potree.org/">Potree</a> for the Liquid Galaxy. 
 

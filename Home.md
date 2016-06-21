@@ -20,11 +20,14 @@ Usage:
     http://lg1:8086/examples/slave.html?yawoffset=1  # one screen right
     http://lg1:8086/examples/slave.html?yawoffset=-1 # one screen left
 
-##### Controls
-
+##### Mouse
 Holding right-click and dragging the mouse changes the camera rotation.  
 Holding left-click and dragging the mouse changes the camera position.  
 The mouse-wheel changes the displacement speed.  
+
+##### Keyboard
 A, S, W, D, R, F changes the camera position.  
 Q, E, Z, C, changes the camera rotation.  
-Spacenav controls are a work in progress (this makes use of <a href="https://github.com/EndPointCorp/lg-peruse-a-rue/">spacenav-emitter</a>)
+
+##### Spacenavigator
+Use Spacenavigator with nodeLib/spacenav-emitter and replace the multiaxis.js inside the NodeJS server's lib directory with nodeLib/multiaxis.js

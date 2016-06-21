@@ -30,4 +30,5 @@ A, S, W, D, R, F changes the camera position.
 Q, E, Z, C, changes the camera rotation.  
 
 ##### Spacenavigator
-Use Spacenavigator with nodeLib/spacenav-emitter and replace the multiaxis.js inside the NodeJS server's lib directory with nodeLib/multiaxis.js
+Use Spacenavigator with nodeLib/spacenav-emitter and replace the multiaxis.js inside the NodeJS server's lib directory with nodeLib/multiaxis.js.  
+Use both buttons simultaneously to reset the camera position.

@@ -17,8 +17,8 @@ Arguments to display:
 Usage:
 
     http://lg1:8086/examples/main.html  # master
-    http://lg1:8086/examples/slave.html?yawoffset=1  # one screen right
-    http://lg1:8086/examples/slave.html?yawoffset=-1 # one screen left
+    http://lg1:8086/examples/slave.html?yawOffset=1  # one screen right
+    http://lg1:8086/examples/slave.html?yawOffset=-1 # one screen left
 
 ##### Mouse
 Holding right-click and dragging the mouse changes the camera rotation.  

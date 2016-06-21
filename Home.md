@@ -2,7 +2,10 @@
 
 An adaptation of <a href="http://potree.org/">Potree</a> for the Liquid Galaxy. 
 
-Download this repository into <a href="https://github.com/EndPointCorp/lg-peruse-a-rue/">peruse-a-rue's node.js server</a>'s public directory. 
+Download this repository into peruse-a-rue's node.js server's public directory.  
+You can use one of the following:
+* [Asherat peruse-a-rue](https://github.com/asherat/asherat666-peruse-a-rue)
+* [Endpoint peruse-a-rue](https://github.com/EndPointCorp/lg-peruse-a-rue/)
 
 
 

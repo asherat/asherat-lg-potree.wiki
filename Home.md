@@ -33,9 +33,14 @@ Holding left-click and dragging the mouse changes the camera position.
 The mouse-wheel changes the displacement speed.  
 
 ### Keyboard
-A, S, W, D, R, F changes the camera position.  
-Q, E, Z, C, changes the camera rotation.  
+A, D, W, S, R, F changes the camera position (X, Z, Y).  
+T, G, Z, C, Q, E changes the camera rotation (RX, RZ, RY).  
 
 ### Spacenavigator
 Use Spacenavigator with nodeLib/spacenav-emitter and replace the multiaxis.js inside the NodeJS server's lib directory with nodeLib/multiaxis.js.  
 Use both buttons simultaneously to reset the camera position.
+
+## Cloud Point Data
+The data has to be converted using [Potree Converter](https://github.com/potree/PotreeConverter/releases).  
+The source files that Potree Converter accepts are XYZ, LAS, LAZ, PTX or PLY.  
+Include the converted data inside the resources/pointclouds folder and link the master.html and slave.html path parameter to it.

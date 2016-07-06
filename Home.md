@@ -20,9 +20,9 @@ Run the Peruse-a-rue NodeJS server.
 Compile nodeLib/spacenav-emitter.c and run it with the arguments "Device, NodeIP, NodePort".  
 Open Chromium browser with the fullowing URLs.  
 
-    http://lg1:8086/examples/main.html  # master
-    http://lg1:8086/examples/slave.html?yawOffset=1  # one screen right
-    http://lg1:8086/examples/slave.html?yawOffset=-1 # one screen left
+    http://lg1:8086/potree  # master
+    http://lg1:8086/potree/slave.html?yawOffset=1  # one screen right
+    http://lg1:8086/potree/slave.html?yawOffset=-1 # one screen left
 
 Where yawoffset = The x index of the screen, 1 is one screen to the right and -1 is one screen to the left.  
 

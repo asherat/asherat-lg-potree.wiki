@@ -6,15 +6,30 @@ This makes use of <a href="https://github.com/EndPointCorp/lg-three">lg-three.js
 
 ## Installation
 
-Download this repository into peruse-a-rue's NodeJS server's public directory.  
+Download this repository and copy lg-potree folder into peruse-a-rue's NodeJS server's public directory.  
 You can use one of the following:
 * [Asherat peruse-a-rue](https://github.com/asherat/asherat666-peruse-a-rue)
 * [Endpoint peruse-a-rue](https://github.com/EndPointCorp/lg-peruse-a-rue/)
 
 Copy nodeLib/multiaxis.js inside the NodeJS server's lib directory (overwrite)
 
+Copy php-interface files inside /var/www/potree
 
-### Usage:
+Copy the scripts files inside /home/lg/bin (if you have a different location, please modify the php-interface files as needed)
+
+### Usage (BROWSER):
+* Open http://lg1:81/potree
+* Fill in the IP and Port destination of the Node Server
+* Press Initialize LG-Potree
+* Press Connect SpaceNavigator
+
+If for some reason you would need to refresh the browsers, click on Refresh Browsers.  
+
+You can access the cloud point viewer manager page by clicking on Cloud Point Manager.  
+
+You can switch between cloud point data by selecting it from the menu (NOT IMPLEMENTED YET).  
+
+### Usage (SHELL):
 
 Run the Peruse-a-rue NodeJS server.  
 Compile nodeLib/spacenav-emitter.c and run it with the arguments "Device, NodeIP, NodePort".  

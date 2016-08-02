@@ -13,6 +13,12 @@ You can use one of the following:
 
 Copy php-interface files inside /var/www/potree
 
+### Spacenav-emitter
+
+In order to use the SpaceNavigator, place the 90-spacenavigator.rules inside /etc/udev/rules.d folder, so it assigns a name to the input device.  
+Then compile the driver file by executing "gcc -m32 -o NODEJSPATH/spacenav-emitter NODEJSPATH/spacenav-emitter.c".  
+You might need to install gcc and gcc-multilib.  
+
 #### SSH_KEYS
 
 In order to enable the browser to send ssh commands by PHP, follow these steps:
@@ -36,7 +42,7 @@ You can switch between point cloud data by selecting it from the menu.
 ## Usage (SHELL):
 
 Run the Peruse-a-rue NodeJS server.  
-Compile nodeLib/spacenav-emitter.c and run it with the arguments "Device, NodeIP, NodePort".  
+Compile nodeLib/spacenav-emitter.c and run the spacenav-emitter with the  "Device, NodeIP, NodePort" arguments (for example "./spacenav-emitter /dev/input/spacenavigator 127.0.0.1 8086").  
 Open Chromium browser with the following URLs.  
 
     http://lg1:8086/potree  # master
@@ -55,8 +61,8 @@ The mouse-wheel changes the displacement speed.
 A, D, W, S, R, F changes the camera position (X, Z, Y).  
 T, G, Z, C, Q, E changes the camera rotation (RX, RZ, RY).  
 
-### Spacenavigator
-Use Spacenavigator with nodeLib/spacenav-emitter and replace the multiaxis.js inside the NodeJS server's lib directory with nodeLib/multiaxis.js.  
+### Spacenavigator 
+Move using the sixaxis controller.
 Use both buttons simultaneously to reset the camera position.
 
 ## Point Cloud Data

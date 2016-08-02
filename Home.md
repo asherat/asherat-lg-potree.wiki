@@ -16,8 +16,11 @@ Copy php-interface files inside /var/www/potree
 #### SSH_KEYS
 
 In order to enable the browser to send ssh commands by PHP, follow these steps:
-* ssh-keygen
-* UNFINISHED
+* ssh-keygen (DON'T use a passphrase, as there is a known bug that it won't allow access)
+* mkdir /opt/www-files
+* cp $HOME/.ssh/id-rsa* /opt/www-files
+* chown www-data:www-data /opt/www-files
+* chown www-data:www-data /opt/www-files/*
 
 ## Usage (BROWSER):
 * Open http://nodeIP/potree 

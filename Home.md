@@ -13,13 +13,13 @@ You can use one of the following:
 
 Copy php-interface files inside /var/www/potree
 
-### SSH_KEYS
+#### SSH_KEYS
 
 In order to enable the browser to send ssh commands by PHP, follow these steps:
 * ssh-keygen
 * UNFINISHED
 
-### Usage (BROWSER):
+## Usage (BROWSER):
 * Open http://nodeIP/potree 
 * Fill in the IP for the external LG and the Port destination of the Node Server #Port is 8086 by default
 * Press Initialize LG-Potree
@@ -30,7 +30,7 @@ You can access the point cloud viewer manager page by clicking on Point Cloud Ma
 
 You can switch between point cloud data by selecting it from the menu.  
 
-### Usage (SHELL):
+## Usage (SHELL):
 
 Run the Peruse-a-rue NodeJS server.  
 Compile nodeLib/spacenav-emitter.c and run it with the arguments "Device, NodeIP, NodePort".  

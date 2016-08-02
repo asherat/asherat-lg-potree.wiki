@@ -13,6 +13,12 @@ You can use one of the following:
 
 Copy php-interface files inside /var/www/potree
 
+### SSH_KEYS
+
+In order to enable the browser to send ssh commands by PHP, follow these steps:
+* ssh-keygen
+* UNFINISHED
+
 ### Usage (BROWSER):
 * Open http://nodeIP/potree 
 * Fill in the IP for the external LG and the Port destination of the Node Server #Port is 8086 by default
@@ -53,4 +59,4 @@ Use both buttons simultaneously to reset the camera position.
 ## Point Cloud Data
 The data has to be converted using [Potree Converter](https://github.com/potree/PotreeConverter/releases).  
 The source files that Potree Converter accepts are XYZ, LAS, LAZ, PTX or PLY.  
-Include the converted data inside the resources/pointclouds folder and link the master.html and slave.html path parameter to it.
+Include the converted data inside the resources/pointclouds folder.

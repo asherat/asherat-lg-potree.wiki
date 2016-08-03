@@ -27,9 +27,12 @@ In order to enable the browser to send ssh commands by PHP, follow these steps:
 * cp $HOME/.ssh/id-rsa* /opt/www-files
 * chown www-data:www-data /opt/www-files
 * chown www-data:www-data /opt/www-files/*
+* ssh-copy-id [username]@[LG_IP] (For example: "ssh-copy-id lg@10.100.0.101")
+
+The last command will request the Liquid Galaxy to include our ssh keys inside authorized_keys. This will allow ssh connections using only the ssh keys instead of the password.
 
 ## Usage (BROWSER):
-* Open http://nodeIP/potree 
+* Open http://[nodeIP]/potree 
 * Fill in the IP for the external LG and the Port destination of the Node Server #Port is 8086 by default
 * Press Initialize LG-Potree
 
@@ -45,27 +48,29 @@ Run the Peruse-a-rue NodeJS server.
 Compile nodeLib/spacenav-emitter.c and run the spacenav-emitter with the  "Device, NodeIP, NodePort" arguments (for example "./spacenav-emitter /dev/input/spacenavigator 127.0.0.1 8086").  
 Open Chromium browser with the following URLs.  
 
-    http://lg1:8086/potree  # master
-    http://lg1:8086/potree/slave.html?yawOffset=1  # one screen right
-    http://lg1:8086/potree/slave.html?yawOffset=-1 # one screen left
+    http://[node_IP]:[node_Port]/lg-potree  # master
+    http://[node_IP]:[node_Port]/lg-potree/slave.html?yawOffset=1  # one screen right
+    http://[node_IP]:[node_Port]/lg-potree/slave.html?yawOffset=-1 # one screen left
 
 Where yawoffset = The x index of the screen, 1 is one screen to the right and -1 is one screen to the left.  
 
 ## Controls
 ### Mouse
-Holding right-click and dragging the mouse changes the camera rotation.  
-Holding left-click and dragging the mouse changes the camera position.  
-The mouse-wheel changes the displacement speed.  
+* Holding right-click and dragging the mouse changes the camera rotation.  
+* Holding left-click and dragging the mouse changes the camera position.  
+* The mouse-wheel changes the displacement speed.  
 
 ### Keyboard
-A, D, W, S, R, F changes the camera position (X, Z, Y).  
-T, G, Z, C, Q, E changes the camera rotation (RX, RZ, RY).  
+* A, D (x-axis), W, S (z-axis), R, F (y-axis) changes the camera position (X, Z, Y).  
+* T, G (x-axis), Z, C (z-axis), Q, E (y-axis) changes the camera rotation.  
+* Press L to reset the camera.
 
 ### Spacenavigator 
 Move using the sixaxis controller.
-Use both buttons simultaneously to reset the camera position.
+Use left and right buttons to increase or decrease the displacement speed, respectively.
+Use both buttons simultaneously to reset the camera.
 
 ## Point Cloud Data
 The data has to be converted using [Potree Converter](https://github.com/potree/PotreeConverter/releases).  
-The source files that Potree Converter accepts are XYZ, LAS, LAZ, PTX or PLY.  
-Include the converted data inside the resources/pointclouds folder.
+The files that Potree Converter accepts are XYZ, LAS, LAZ, PTX or PLY.  
+Copy the converted data inside the resources/pointclouds folder.  

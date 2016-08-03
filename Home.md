@@ -22,6 +22,7 @@ You might need to install gcc and gcc-multilib.
 #### SSH_KEYS
 
 In order to enable the browser to send ssh commands by PHP, follow these steps:
+* apt-get install libssh2-php && service apache2 restart
 * ssh-keygen (DON'T use a passphrase, as there is a known bug that it won't allow access)
 * mkdir /opt/www-files
 * cp $HOME/.ssh/id-rsa* /opt/www-files

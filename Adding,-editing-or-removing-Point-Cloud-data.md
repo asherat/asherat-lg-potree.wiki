@@ -1,5 +1,3 @@
-WORK IN PROGRESS
-
 The data has to be converted using [Potree Converter](https://github.com/potree/PotreeConverter/releases).  
 The files that Potree Converter accepts are XYZ, LAS, LAZ, PTX or PLY.  
 You can manager Point Cloud data by using the button Manage Point Cloud Files or by doing it manually.

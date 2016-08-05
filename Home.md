@@ -22,20 +22,21 @@ The files that Potree Converter accepts are XYZ, LAS, LAZ, PTX or PLY.
 Copy the converted data inside the resources/pointclouds folder. 
  
 ## Usage (BROWSER):
-* Open http://[nodeIP]/potree 
-* Fill in the IP for the external LG and the Port destination of the Node Server #Port is 8086 by default
+* Open http://[nodeIP]
+* Fill in the IP for the dLG and the IP and Port of the Node Server (Port is 8086 by default)
 * Press Initialize LG-Potree
 
 If for some reason you would need to refresh the browsers, click on Refresh Browsers.  
 
-You can access the point cloud viewer manager page by clicking on Point Cloud Manager.  
+You can access the point cloud viewer manager page by clicking on [Point Cloud Manager](Point-Cloud-Manager).  
 
 You can switch between point cloud data by selecting it from the menu.  
 
 ## Usage (SHELL):
 
-Run the Peruse-a-rue NodeJS server.  
-Compile nodeLib/spacenav-emitter.c and run the spacenav-emitter with the  "Device, NodeIP, NodePort" arguments (for example "./spacenav-emitter /dev/input/spacenavigator 127.0.0.1 8086").  
+Run the Peruse-a-rue NodeJS server by executing asherat666-peruse-a-rue/bin/peruse-a-rue.  
+Run the SpaceNavigator
+Compile nodeLib/spacenav-emitter.c and run the spacenav-emitter with the  "Device, NodeIP, NodePort" arguments .  
 Open Chromium browser with the following URLs.  
 
     http://[node_IP]:[node_Port]/lg-potree  # master

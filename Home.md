@@ -1,5 +1,4 @@
 # LG-Potree - Point Cloud Visualization for Liquid Galaxy
-
 An adaptation of <a href="http://potree.org/">Potree</a> for the Liquid Galaxy. 
 
 This makes use of <a href="https://github.com/EndPointCorp/lg-three">lg-three.js</a>.
@@ -20,7 +19,18 @@ Now, you can either run install.sh or follow the next steps:
 ## Point Cloud Data
 The data has to be converted using [Potree Converter](https://github.com/potree/PotreeConverter/releases).  
 The files that Potree Converter accepts are XYZ, LAS, LAZ, PTX or PLY.  
-Copy the converted data inside the resources/pointclouds folder.  
+Copy the converted data inside the resources/pointclouds folder. 
+ 
+## Usage (BROWSER):
+* Open http://[nodeIP]/potree 
+* Fill in the IP for the external LG and the Port destination of the Node Server #Port is 8086 by default
+* Press Initialize LG-Potree
+
+If for some reason you would need to refresh the browsers, click on Refresh Browsers.  
+
+You can access the point cloud viewer manager page by clicking on Point Cloud Manager.  
+
+You can switch between point cloud data by selecting it from the menu.  
 
 ## Usage (SHELL):
 
@@ -46,7 +56,7 @@ Where yawoffset = The x index of the screen, 1 is one screen to the right and -1
 * Press L to reset the camera.
 
 ### Spacenavigator 
-Move using the sixaxis controller.
-Use left and right buttons to increase or decrease the displacement speed, respectively.
-Use both buttons simultaneously to reset the camera.
+Move using the sixaxis controller.  
+Use left and right buttons to increase or decrease the displacement speed, respectively.  
+Use both buttons simultaneously to reset the camera.  
 

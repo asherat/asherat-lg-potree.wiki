@@ -17,9 +17,8 @@ Now, you can either run install.sh or follow the next steps:
 * [Compile controller drivers](SpaceNavigator-controller-drivers)
 
 ## Point Cloud Data
-The data has to be converted using [Potree Converter](https://github.com/potree/PotreeConverter/releases).  
-The files that Potree Converter accepts are XYZ, LAS, LAZ, PTX or PLY.  
-Copy the converted data inside the resources/pointclouds folder. 
+If you would like to add/edit/remove point cloud data, please refer to [Adding, editing or removing Point Cloud data](Adding,-editing-or-removing-Point-Cloud-data)
+
  
 ## Usage (BROWSER):
 * Open http://[nodeIP]
@@ -34,7 +33,7 @@ You can access the point cloud viewer manager page by clicking on [Point Cloud M
 
 Run the Peruse-a-rue NodeJS server by executing asherat666-peruse-a-rue/bin/peruse-a-rue.  
 Run the SpaceNavigator
-Compile nodeLib/spacenav-emitter.c and run the spacenav-emitter with the  "Device, NodeIP, NodePort" arguments .  
+Run the spacenav-emitter with the "Device, NodeIP, NodePort" arguments (for example "asherat666-peruse-a-rue/bin/spacenav-emitter /dev/input/spacenavigator 127.0.0.1 8086").  
 Open Chromium browser with the following URLs.  
 
     http://[node_IP]:[node_Port]/lg-potree  # master

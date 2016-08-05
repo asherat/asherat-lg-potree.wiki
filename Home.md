@@ -6,20 +6,18 @@ This makes use of <a href="https://github.com/EndPointCorp/lg-three">lg-three.js
 
 ## Installation
 
-Download this repository and copy the nodeServer folder into peruse-a-rue's NodeJS server's directory.  
-You can use one of the following:
-* [Asherat peruse-a-rue](https://github.com/asherat/asherat666-peruse-a-rue)
-* [Endpoint peruse-a-rue](https://github.com/EndPointCorp/lg-peruse-a-rue/)
+* Download this repository.  
+* Download peruse-a-rue from [Asherat peruse-a-rue](https://github.com/asherat/asherat666-peruse-a-rue)
+* Save both repositories at /home/lg.  
 
-Copy php-interface files inside /var/www/potree
+Now, you can either run install.sh or follow the next steps:
+* Copy nodeServer files inside asherat666-peruse-a-rue.  
+* Copy php-interface files inside /var/www.  
+* You can use the scripts inside the Scripts folder to start and stop the application.  
+* [Get ssh access](#ssh-keys)
+* [Compile controller drivers](#spacenav-emitter)
 
-### Spacenav-emitter
-
-In order to use the SpaceNavigator, place the 90-spacenavigator.rules inside /etc/udev/rules.d folder, so it assigns a name to the input device.  
-Then compile the driver file by executing "gcc -m32 -o NODEJSPATH/spacenav-emitter NODEJSPATH/spacenav-emitter.c".  
-You might need to install gcc and gcc-multilib.  
-
-#### SSH_KEYS
+#### SSH KEYS
 
 In order to enable the browser to send ssh commands by PHP, follow these steps:
 * apt-get install libssh2-php && service apache2 restart
@@ -32,6 +30,11 @@ In order to enable the browser to send ssh commands by PHP, follow these steps:
 
 The last command will request the Liquid Galaxy to include our ssh keys inside authorized_keys. This will allow ssh connections using only the ssh keys instead of the password.
 
+### Spacenav-emitter
+
+In order to use the SpaceNavigator, place the 90-spacenavigator.rules inside /etc/udev/rules.d folder, so it assigns a name to the input device.  
+Then compile the driver file by executing "gcc -m32 -o NODEJSPATH/spacenav-emitter NODEJSPATH/spacenav-emitter.c".  
+You might need to install gcc and gcc-multilib.  
 ## Usage (BROWSER):
 * Open http://[nodeIP]/potree 
 * Fill in the IP for the external LG and the Port destination of the Node Server #Port is 8086 by default

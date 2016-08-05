@@ -30,8 +30,6 @@ If for some reason you would need to refresh the browsers, click on Refresh Brow
 
 You can access the point cloud viewer manager page by clicking on [Point Cloud Manager](Point-Cloud-Manager).  
 
-You can switch between point cloud data by selecting it from the menu.  
-
 ## Usage (SHELL):
 
 Run the Peruse-a-rue NodeJS server by executing asherat666-peruse-a-rue/bin/peruse-a-rue.  

@@ -46,7 +46,7 @@ Allow access to the Server
     sudo reboot
 
 ## Point Cloud Data
-If you would like to add/edit/remove point cloud data, please refer to [Adding, editing or removing Point Cloud data](Adding,-editing-or-removing-Point-Cloud-data)
+If you would like to add, edit or remove point cloud data, please refer to [Adding, editing or removing Point Cloud data](Adding,-editing-or-removing-Point-Cloud-data)
 
  
 ## Usage (BROWSER):

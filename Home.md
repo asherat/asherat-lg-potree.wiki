@@ -4,9 +4,11 @@ An adaptation of <a href="http://potree.org/">Potree</a> for the Liquid Galaxy.
 This makes use of <a href="https://github.com/EndPointCorp/lg-three">lg-three.js</a>.
 
 ## Requeriments
-Have an apache2 server with php5 and libssh2-php libraries.
+Have an apache2 server with php5 and libssh2-php libraries.  
 
    sudo apt-get install apache2 php5 libssh2-php && sudo service apache2 restart
+
+Have chromium-browser installed in the Liquid Galaxy nodes
 
 ## Installation
 Get the necessary dependencies (gcc-multilib is used to compile the SpaceNavigator drivers)
@@ -19,7 +21,7 @@ Get the latest repository versions
     git clone https://github.com/asherat/asherat666-lg-potree
     git clone https://github.com/asherat/asherat666-peruse-a-rue
 
-Copy this repository files into peruse-a-rue
+Copy this repository files into peruse-a-rue  
 
     cp /home/lg/asherat666-lg-potree/scripts/* /home/lg/asherat666-peruse-a-rue
     cp -R /home/lg/asherat666-lg-potree/nodeServer/* /home/lg/asherat666-peruse-a-rue

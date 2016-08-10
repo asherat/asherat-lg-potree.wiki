@@ -5,10 +5,10 @@ This makes use of <a href="https://github.com/EndPointCorp/lg-three">lg-three.js
 
 ## Requeriments
 Have an apache2 server with php5 and libssh2-php libraries.  
-
-   sudo apt-get install apache2 php5 libssh2-php && sudo service apache2 restart
-
-Have chromium-browser installed in the Liquid Galaxy nodes
+```
+sudo apt-get install apache2 php5 libssh2-php && sudo service apache2 restart  
+```
+Have chromium-browser installed in the Liquid Galaxy nodes.  
 
 ## Installation
 Get the necessary dependencies (gcc-multilib is used to compile the SpaceNavigator drivers)
@@ -56,13 +56,13 @@ You can use the scripts inside the Scripts folder to start and stop the applicat
 * Run the Peruse-a-rue NodeJS server by executing asherat666-peruse-a-rue/bin/peruse-a-rue.  
 * Run the SpaceNavigator
 * Make sure that the device is plugged in and execute 
-
+```
     spacenav-emitter [Device] [NodeIP] [NodePort]
-    
-*  For example 
-
+```  
+For example 
+```
     bin/spacenav-emitter /dev/input/spacenavigator 127.0.0.1 8086
-
+```
 * Open Chromium browser with the following URLs.  
 
     http://[node_IP]:[node_Port]/lg-potree  # master  

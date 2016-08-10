@@ -38,12 +38,14 @@ If you would like to add/edit/remove point cloud data, please refer to [Adding, 
  
 ## Usage (BROWSER):
 * Open http://[nodeIP]
-* Fill in the IP for the dLG and the IP and Port of the Node Server (Port is 8086 by default)
+* Fill in the IP for the LG and the IP and Port of the Node Server (Port is 8086 by default)
 * Press Initialize LG-Potree
 
 If for some reason you would need to refresh the browsers, click on Refresh Browsers.  
 
-You can access the point cloud viewer manager page by clicking on [Point Cloud Manager](Point-Cloud-Manager).  
+You can access the point cloud manager page by clicking on [Point Cloud Manager](Point-Cloud-Manager).  
+
+You can access the point cloud library page to change the current visualized Point Cloud Data.  
 
 ## Usage (SHELL):
 

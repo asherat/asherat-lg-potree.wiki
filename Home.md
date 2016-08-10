@@ -3,18 +3,33 @@ An adaptation of <a href="http://potree.org/">Potree</a> for the Liquid Galaxy.
 
 This makes use of <a href="https://github.com/EndPointCorp/lg-three">lg-three.js</a>.
 
+## Requeriments
+Have an apache2 server with php5 and libssh2-php libraries.
+
+   sudo apt-get install apache2 php5 libssh2-php && sudo service apache2 restart
+
 ## Installation
+Get the necessary dependencies (gcc-multilib is used to compile the SpaceNavigator drivers)
 
-* Download this repository.  
-* Download peruse-a-rue from [Asherat peruse-a-rue](https://github.com/asherat/asherat666-peruse-a-rue)
-* Save both repositories at /home/lg.  
+    sudo apt-get install git nodejs ssh gcc-multilib
 
-Now, you can either run install.sh or follow the next steps:
-* Copy nodeServer files inside asherat666-peruse-a-rue.  
-* Copy php-interface files inside /var/www.  
-* You can use the scripts inside the Scripts folder to start and stop the application.  
-* [Get ssh access](How-to-get-SSH-access-to-Liquid-Galaxy)
-* [Compile controller drivers](SpaceNavigator-controller-drivers)
+Get the latest repository versions
+
+    cd /home/lg
+    git clone https://github.com/asherat/asherat666-lg-potree
+    git clone https://github.com/asherat/asherat666-peruse-a-rue
+
+Copy this repository files into peruse-a-rue
+
+    cp /home/lg/asherat666-lg-potree/scripts/* /home/lg/asherat666-peruse-a-rue
+    cp -R /home/lg/asherat666-lg-potree/nodeServer/* /home/lg/asherat666-peruse-a-rue
+
+Copy the php-interface into apache2 server
+
+    sudo cp /home/lg/asherat666-lg-potree/php-interface/html/* /var/www/html
+
+[Get ssh access](How-to-get-SSH-access-to-Liquid-Galaxy)
+[Compile controller drivers](SpaceNavigator-controller-drivers)
 
 ## Point Cloud Data
 If you would like to add/edit/remove point cloud data, please refer to [Adding, editing or removing Point Cloud data](Adding,-editing-or-removing-Point-Cloud-data)
@@ -31,16 +46,20 @@ You can access the point cloud viewer manager page by clicking on [Point Cloud M
 
 ## Usage (SHELL):
 
-Run the Peruse-a-rue NodeJS server by executing asherat666-peruse-a-rue/bin/peruse-a-rue.  
-Run the SpaceNavigator
-Run the spacenav-emitter with the "Device, NodeIP, NodePort" arguments (for example "asherat666-peruse-a-rue/bin/spacenav-emitter /dev/input/spacenavigator 127.0.0.1 8086").  
-Open Chromium browser with the following URLs.  
+You can use the scripts inside the Scripts folder to start and stop the application or by following the next steps:
+
+* Run the Peruse-a-rue NodeJS server by executing asherat666-peruse-a-rue/bin/peruse-a-rue.  
+* Run the SpaceNavigator
+* Run the spacenav-emitter with the "Device, NodeIP, NodePort" arguments (for example "asherat666-peruse-a-rue/bin/spacenav-emitter /dev/input/spacenavigator 127.0.0.1 8086").  
+* Open Chromium browser with the following URLs.  
 
     http://[node_IP]:[node_Port]/lg-potree  # master
     http://[node_IP]:[node_Port]/lg-potree/slave.html?yawOffset=1  # one screen right
     http://[node_IP]:[node_Port]/lg-potree/slave.html?yawOffset=-1 # one screen left
 
 Where yawoffset = The x index of the screen, 1 is one screen to the right and -1 is one screen to the left.  
+
+
 
 ## Controls
 ### Mouse

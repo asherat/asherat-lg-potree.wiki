@@ -4,6 +4,7 @@ In order to use the SpaceNavigator, copy the udev rule for the spacenavigator, s
 
 
 Compile the driver (You might need to install gcc and gcc-multilib first)  
+
     sudo apt-get install gcc gcc-multilib
     gcc -m32 /home/lg/asherat666-lg-potree/drivers/spacenav-emitter.c -o /home/lg/asherat666-peruse-a-rue/bin/spacenav-emitter
 

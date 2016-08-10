@@ -51,7 +51,8 @@ If you would like to add, edit or remove point cloud data, please refer to [Addi
  
 ## Usage (BROWSER):
 * Open http://[nodeIP]
-* Fill in the IP for the LG and the IP and Port of the Node Server (Port is 8086 by default)
+* Fill in the IP of the Liquid Galaxy
+* Fill in he IP and Port of the Node Server (Port is 8086 by default)
 * Press Initialize LG-Potree
 
 If for some reason you would need to refresh the browsers, click on Refresh Browsers.  

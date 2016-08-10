@@ -13,7 +13,7 @@ Have chromium-browser installed in the Liquid Galaxy nodes.
 ## Installation
 Get the necessary dependencies (gcc-multilib is used to compile the SpaceNavigator drivers)
 
-    sudo apt-get install git nodejs ssh gcc-multilib
+    sudo apt-get install git nodejs npm ssh gcc-multilib
 
 Get the latest repository versions
 
@@ -30,9 +30,20 @@ Copy the php-interface into apache2 server
 
     sudo cp /home/lg/asherat666-lg-potree/php-interface/html/* /var/www/html
 
+Install nodejs libraries
+
+    cd /home/lg/asherat666-peruse-a-rue
+    npm install express express-fileupload unzip
+
 [Get ssh access](How-to-get-SSH-access-to-Liquid-Galaxy)
 
 [Compile controller drivers](SpaceNavigator-controller-drivers)
+
+Allow access to the Server
+
+    sudo iptables -I INPUT -p tcp --dport [PORT] -j ACCEPT  # Port by default is 8086
+    sudo iptables-save
+    sudo reboot
 
 ## Point Cloud Data
 If you would like to add/edit/remove point cloud data, please refer to [Adding, editing or removing Point Cloud data](Adding,-editing-or-removing-Point-Cloud-data)

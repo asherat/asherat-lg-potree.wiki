@@ -1,8 +1,19 @@
-In order to use the SpaceNavigator, place the drivers/90-spacenavigator.rules inside /etc/udev/rules.d folder, so it assigns a name to the input device. 
+In order to use the SpaceNavigator, copy the udev rule for the spacenavigator, so it assigns a name to the input device in /dev/input. 
 
-(You might need to install gcc and gcc-multilib first)  
-Then compile the driver file by executing "gcc -m32 -o asherat666-peruse-a-rue/bin/spacenav-emitter asherat666-lg-potree/drivers/spacenav-emitter.c".  
+    sudo cp /home/lg/asherat666-lg-potree/drivers/90-spacenavigator.rules /etc/udev/rules.d
 
-Make sure that the device is plugged in and execute spacenav-emitter with the "Device, NodeIP, NodePort" arguments (for example "asherat666-peruse-a-rue/bin/spacenav-emitter /dev/input/spacenavigator 127.0.0.1 8086")
 
+Compile the driver (You might need to install gcc and gcc-multilib first)  
+    sudo apt-get install gcc gcc-multilib
+    gcc -m32 /home/lg/asherat666-lg-potree/drivers/spacenav-emitter.c -o /home/lg/asherat666-peruse-a-rue/bin/spacenav-emitter
+
+Make sure that the device is plugged in and execute 
+
+    spacenav-emitter [Device] [NodeIP] [NodePort]
+
+For example 
+
+    bin/spacenav-emitter /dev/input/spacenavigator 127.0.0.1 8086
+
+For additional information please refer to this wiki page [LinuxSpaceNavigator](https://github.com/LiquidGalaxy/liquid-galaxy/wiki/LinuxSpaceNavigator)
 

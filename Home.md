@@ -53,14 +53,20 @@ You can use the scripts inside the Scripts folder to start and stop the applicat
 
 * Run the Peruse-a-rue NodeJS server by executing asherat666-peruse-a-rue/bin/peruse-a-rue.  
 * Run the SpaceNavigator
-* Run the spacenav-emitter with the "Device, NodeIP, NodePort" arguments (for example "asherat666-peruse-a-rue/bin/spacenav-emitter /dev/input/spacenavigator 127.0.0.1 8086").  
+* Make sure that the device is plugged in and execute 
+
+    spacenav-emitter [Device] [NodeIP] [NodePort]
+    
+*  For example 
+
+    bin/spacenav-emitter /dev/input/spacenavigator 127.0.0.1 8086
+
 * Open Chromium browser with the following URLs.  
 
-    http://[node_IP]:[node_Port]/lg-potree  # master
-    http://[node_IP]:[node_Port]/lg-potree/slave.html?yawOffset=1  # one screen right
-    http://[node_IP]:[node_Port]/lg-potree/slave.html?yawOffset=-1 # one screen left
-
-Where yawoffset = The x index of the screen, 1 is one screen to the right and -1 is one screen to the left.  
+    http://[node_IP]:[node_Port]/lg-potree  # master  
+    http://[node_IP]:[node_Port]/lg-potree/slave.html?yawOffset=1  # one screen right  
+    http://[node_IP]:[node_Port]/lg-potree/slave.html?yawOffset=-1 # one screen left  
+   Where yawoffset = The x index of the screen, 1 is one screen to the right and -1 is one screen to the left.  
 
 
 

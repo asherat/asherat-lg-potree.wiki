@@ -1,5 +1,6 @@
 The data has to be converted using [Potree Converter](https://github.com/potree/PotreeConverter/releases).  
 The files that Potree Converter accepts are XYZ, LAS, LAZ, PTX or PLY.  
+
 You can manage point cloud data by using the Point Cloud Manager or by doing it manually.  
 The manager and the library will automatically detect the changes the next time that the page is refreshed.  
 

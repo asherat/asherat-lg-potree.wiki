@@ -1,8 +1,8 @@
 In order to enable the browser to send ssh commands by PHP, follow these steps:
 
-Create ssh keys
+Create ssh keys if you don't have them (DON'T use a passphrase, as there is a known bug that it won't allow access)
 
-    ssh-keygen (DON'T use a passphrase, as there is a known bug that it won't allow access)
+    ssh-keygen 
 
 Copy the ssh keys into an specific folder
 

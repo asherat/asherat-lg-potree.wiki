@@ -90,12 +90,12 @@ For example
 * The mouse-wheel changes the displacement speed.  
 
 ### Keyboard
-* A, D (x-axis), W, S (z-axis), R, F (y-axis) changes the camera position (X, Z, Y).  
+* A, D (x-axis), W, S (z-axis), R, F (y-axis) changes the camera position.  
 * T, G (x-axis), Z, C (z-axis), Q, E (y-axis) changes the camera rotation.  
 * Press L to reset the camera.
 
 ### Spacenavigator 
 Move using the sixaxis controller.  
-Use left and right buttons to increase or decrease the displacement speed, respectively.  
+Use left and right buttons to decrease or increase the displacement speed, respectively.  
 Use both buttons simultaneously to reset the camera.  
 

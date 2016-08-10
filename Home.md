@@ -29,6 +29,7 @@ Copy the php-interface into apache2 server
     sudo cp /home/lg/asherat666-lg-potree/php-interface/html/* /var/www/html
 
 [Get ssh access](How-to-get-SSH-access-to-Liquid-Galaxy)
+
 [Compile controller drivers](SpaceNavigator-controller-drivers)
 
 ## Point Cloud Data

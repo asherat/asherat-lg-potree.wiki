@@ -7,7 +7,7 @@ Create ssh keys if you don't have them (DON'T use a passphrase, as there is a kn
 Copy the ssh keys into an specific folder
 
     sudo mkdir /opt/www-files
-    sudo cp $HOME/.ssh/id-rsa* /opt/www-files
+    sudo cp $HOME/.ssh/*id_rsa* /opt/www-files
     sudo chown www-data:www-data /opt/www-files
     sudo chown www-data:www-data /opt/www-files/*
 
@@ -15,4 +15,6 @@ Include the ssh keys into the LG master node authorized keys (it will prompt for
     
     ssh-copy-id [username]@[LG_IP] (For example: "ssh-copy-id lg@10.100.0.101")
 
-This will allow ssh connections using only the ssh keys instead of the password.
+This will allow ssh connections using only the ssh keys instead of the password. Just try:
+
+    ssh [username]@[LG_IP]

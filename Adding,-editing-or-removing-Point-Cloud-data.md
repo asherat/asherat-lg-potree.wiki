@@ -1,18 +1,36 @@
 The data has to be converted using [Potree Converter](https://github.com/potree/PotreeConverter/releases).  
 The files that Potree Converter accepts are XYZ, LAS, LAZ, PTX or PLY.  
-You can manager Point Cloud data by using the button Manage Point Cloud Files or by doing it manually.
+You can manage point cloud data by using the Point Cloud Manager or by doing it manually.
 
 # File Manager
+## Add
 * Compress the converted data folder content into a zip.  
 * Use the Point Cloud Manager in the main web application.
 * Click the green cross to add a new Point Cloud Data
-* Select the zip file.  
-* Input the desired name.
-* Select the image file for the preview. 
+ * Select the zip file.  
+ * Input the desired name.
+ * Select the image file for the preview. 
+ * Click on Add
+
+## Edit
+* Click on the edit button below the point cloud preview image
+ * Specify the new name
+ * Select a new image file
+
+## Delete
+* Click on the delete button below the point cloud preview image
+ * A confirmation window will popup
 
 # Manually
-* Include a preview.png inside the converted data (where cloud.js file is).  
-* Copy the converted data inside the asherat666-peruse-a-rue/public/lg-potree/resources/pointclouds/[NAME] folder.  
+## Add
+* Include a preview.png inside the converted data (where cloud.js file is)
+* Copy the converted data inside the asherat666-peruse-a-rue/public/lg-potree/resources/pointclouds/[NAME] folder
 
-The manager and the library will automatically detect the changes when the page is refreshed.
+## Edit
+* To edit the point cloud data name, change asherat666-peruse-a-rue/public/lg-potree/resources/pointclouds/[NAME]  folder's name
+* To edit the image, change the preview.png inside the previous mentioned folder with the desired new .png image
 
+## Delete
+* Directly delete the asherat666-peruse-a-rue/public/lg-potree/resources/pointclouds/[NAME] folder
+
+The manager and the library will automatically detect the changes the next time that the page is refreshed.

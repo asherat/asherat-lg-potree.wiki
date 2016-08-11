@@ -1,4 +1,4 @@
-# LG-Potree - Point Cloud Visualization for Liquid Galaxy
+# Point Cloud Visualization for Liquid Galaxy
 An adaptation of <a href="http://potree.org/">Potree</a> for the Liquid Galaxy. 
 
 This makes use of <a href="https://github.com/EndPointCorp/lg-three">lg-three.js</a>.

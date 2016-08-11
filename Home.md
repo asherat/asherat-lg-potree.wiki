@@ -46,9 +46,9 @@ Allow access to the Server
     sudo reboot
 
 ## Initialization (BROWSER):
-* Open http://[nodeIP]
+* Open http://[node_IP]
 * Fill in the IP of the Liquid Galaxy
-* Fill in he IP and Port of the Node Server (Port is 8086 by default)
+* Fill in the IP and Port of the Node Server (Port is 8086 by default)
 * Press Initialize LG-Potree
 
 If for some reason you would need to refresh the browsers, click on Refresh Browsers.  

@@ -11,6 +11,8 @@ If you need to transform any other type of data into the accepted ones by Potree
 * [ParaView](http://www.paraview.org)
 * [Maya](http://usa.autodesk.com/maya)
 
+Despite of this, it is HIGHLY recommended not to import 3D models, as this project focus on using Point Cloud data.
+The 3D models have less information to be represented and, therefore, the Point Cloud transformed data will have unfilled parts.
 
 #Point Cloud Management
 You can manage point cloud data by using the Point Cloud Manager or by doing it manually.  

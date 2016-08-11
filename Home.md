@@ -49,7 +49,7 @@ Allow access to the Server
 If you would like to add, edit or remove point cloud data, please refer to [Adding, editing or removing Point Cloud data](Adding,-editing-or-removing-Point-Cloud-data)
 
  
-## Usage (BROWSER):
+## Initialization (BROWSER):
 * Open http://[nodeIP]
 * Fill in the IP of the Liquid Galaxy
 * Fill in he IP and Port of the Node Server (Port is 8086 by default)
@@ -61,7 +61,7 @@ You can access the point cloud manager page by clicking on [Point Cloud Manager]
 
 You can access the point cloud library page to change the current visualized Point Cloud Data.  
 
-## Usage (SHELL):
+## Initialization (SHELL):
 
 You can use the scripts inside the Scripts folder to start and stop the application or by following the next steps:
 
@@ -75,13 +75,33 @@ For example
 ```
     bin/spacenav-emitter /dev/input/spacenavigator 127.0.0.1 8086
 ```
-* Open Chromium browser with the following URLs.  
+* Open Chromium browsers with the following URLs in the Liquid Galaxy nodes:  
 
     http://[node_IP]:[node_Port]/lg-potree  # master  
     http://[node_IP]:[node_Port]/lg-potree/slave.html?yawOffset=1  # one screen right  
     http://[node_IP]:[node_Port]/lg-potree/slave.html?yawOffset=-1 # one screen left  
    Where yawoffset = The x index of the screen, 1 is one screen to the right and -1 is one screen to the left.  
 
+* Open the Point Cloud Library by entering the following URL:
+
+    http://[node_IP]:[node_Port]/lg-potree/library # Kiosk
+
+* You can access the Point Cloud Manager by going the the following URL:
+
+    http://[node_IP]:[node_Port]/lg-potree/manager
+
+## Usage
+### Point Cloud Library
+In the library you can switch between point cloud data by selecting it from the menu.  
+
+It also has a menu at the top-right corner that changes the different options from Potree in the Liquid Galaxy.
+Just change the manager options as you would usually do in the master node.  
+
+You can press the Refresh browsers to tell the Liquid Galaxy browsers to refresh (through javascript).  
+
+### Point Cloud Manager
+This page allows you to manage the different Point Clouds to be visualized.  
+If you would like to add/edit/remove point cloud data, please refer to [Adding, editing or removing Point Cloud data](Adding,-editing-or-removing-Point-Cloud-data).  
 
 
 ## Controls

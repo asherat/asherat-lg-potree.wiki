@@ -72,10 +72,11 @@ For example
     bin/spacenav-emitter /dev/input/spacenavigator 127.0.0.1 8086
 ```
 * Open Chromium browsers with the following URLs in the Liquid Galaxy nodes:  
-
+```
     http://[node_IP]:[node_Port]/lg-potree  # master  
     http://[node_IP]:[node_Port]/lg-potree/slave.html?yawOffset=1  # one screen right  
     http://[node_IP]:[node_Port]/lg-potree/slave.html?yawOffset=-1 # one screen left  
+```
    Where yawoffset = The x index of the screen, 1 is one screen to the right and -1 is one screen to the left.  
 
 * Open the Point Cloud Library by entering the following URL:

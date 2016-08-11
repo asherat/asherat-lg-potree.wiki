@@ -45,10 +45,6 @@ Allow access to the Server
     sudo iptables-save
     sudo reboot
 
-## Point Cloud Data
-If you would like to add, edit or remove point cloud data, please refer to [Adding, editing or removing Point Cloud data](Adding,-editing-or-removing-Point-Cloud-data)
-
- 
 ## Initialization (BROWSER):
 * Open http://[nodeIP]
 * Fill in the IP of the Liquid Galaxy
@@ -113,10 +109,11 @@ If you would like to add/edit/remove point cloud data, please refer to [Adding, 
 ### Keyboard
 * A, D (x-axis), W, S (z-axis), R, F (y-axis) changes the camera position.  
 * T, G (x-axis), Z, C (z-axis), Q, E (y-axis) changes the camera rotation.  
+* Use the wheel to increase or decrease the displacement speed.
 * Press L to reset the camera.
 
 ### Spacenavigator 
 Move using the sixaxis controller.  
-Use left and right buttons to decrease or increase the displacement speed, respectively.  
+Use the right and left buttons to increase or decrease the displacement speed, respectively.  
 Use both buttons simultaneously to reset the camera.  
 

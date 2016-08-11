@@ -1,6 +1,6 @@
 #Point Cloud Importing
 The data has to be converted using [Potree Converter](https://github.com/potree/PotreeConverter/releases).  
-The files that Potree Converter accepts are XYZ, LAS, LAZ, PTX or PLY. Take into account that they must be readable and, thus, the files must be in ASCII. not in binary.
+The files that Potree Converter accepts are XYZ, LAS, LAZ, PTX or PLY. Take into account that they must be readable and, thus, the files must be in ASCII format, not in binary.
 
 ##How to transform other types into acceptable ones
 If you need to transform any other type of data into the accepted ones by Potree Converter, there are many applications that let you do so:

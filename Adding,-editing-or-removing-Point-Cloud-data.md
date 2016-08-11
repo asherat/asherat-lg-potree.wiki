@@ -16,7 +16,7 @@ If you need to transform any other type of data into the accepted ones by Potree
 You can manage point cloud data by using the Point Cloud Manager or by doing it manually.  
 The manager and the library will automatically detect the changes the next time that the page is refreshed.  
 
-## File Manager
+## Point Cloud Manager
 ### Add
 * Compress the converted data folder content into a zip.  
 * Use the Point Cloud Manager in the main web application.

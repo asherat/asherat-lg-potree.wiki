@@ -8,7 +8,8 @@ Have an apache2 server with php5 and libssh2-php libraries.
 ```
 sudo apt-get install apache2 php5 libssh2-php && sudo service apache2 restart  
 ```
-Have chromium-browser installed in the Liquid Galaxy nodes.  
+Have chromium-browser installed with WebGL enabled in the Liquid Galaxy nodes.  
+In order to check and/or active WebGL, follow this [LINK](http://askubuntu.com/questions/299345/how-to-enable-webgl-in-chrome-on-ubuntu)
 
 ## Installation
 Get the necessary dependencies (gcc-multilib is used to compile the SpaceNavigator drivers)

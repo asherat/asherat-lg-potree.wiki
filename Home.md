@@ -59,7 +59,7 @@ You can use the scripts inside the Scripts folder to start and stop the applicat
 
 * Run the Peruse-a-rue NodeJS server by executing asherat666-peruse-a-rue/bin/peruse-a-rue.  
 * Run the SpaceNavigator
-* Make sure that the device is plugged in and execute 
+ * Make sure that the device is plugged in and execute 
 ```
     spacenav-emitter [device] [node_IP] [node_Port]
 ```  

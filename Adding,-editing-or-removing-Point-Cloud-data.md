@@ -22,11 +22,11 @@ The manager and the library will automatically detect the changes the next time 
 ### Add
 * Compress the converted data folder content into a zip. (Only the content!).   
 * Use the Point Cloud Manager in the main web application.
-* Click the green cross to add a new Point Cloud Data
- * Select the zip file.  
- * Input the desired name.
- * Select the image file for the preview. 
- * Click on Add
+ * Click the green cross to add a new Point Cloud Data
+  * Select the zip file.  
+  * Input the desired name.
+  * Select the image file for the preview. 
+  * Click on Add
 
 ### Edit
 * Click on the edit button below the point cloud preview image

@@ -20,7 +20,7 @@ The manager and the library will automatically detect the changes the next time 
 
 ## Point Cloud Manager
 ### Add
-* Compress the converted data folder content into a zip. (Only the content!) 
+* Compress the converted data folder content into a zip. (Only the content!).   
 * Use the Point Cloud Manager in the main web application.
 * Click the green cross to add a new Point Cloud Data
  * Select the zip file.  

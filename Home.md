@@ -31,14 +31,9 @@ Copy the php-interface into apache2 server
 
     sudo cp /home/lg/asherat666-lg-potree/php-interface/html/* /var/www/html
 
-Install nodejs libraries
-
-    cd /home/lg/asherat666-peruse-a-rue
-    npm install express express-fileupload unzip
-
 [Get ssh access](How-to-get-SSH-access-to-Liquid-Galaxy)
 
-[Compile controller drivers](SpaceNavigator-controller-drivers)
+(OPTIONAL) [Compile controller drivers](SpaceNavigator-controller-drivers)
 
 Allow access to the Server
 
@@ -66,7 +61,7 @@ You can use the scripts inside the Scripts folder to start and stop the applicat
 * Run the SpaceNavigator
 * Make sure that the device is plugged in and execute 
 ```
-    spacenav-emitter [Device] [NodeIP] [NodePort]
+    spacenav-emitter [device] [node_IP] [node_Port]
 ```  
 For example 
 ```

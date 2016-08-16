@@ -12,9 +12,9 @@ Have chromium-browser installed with WebGL enabled in the Liquid Galaxy nodes.
 In order to check and/or active WebGL, follow this [LINK](http://askubuntu.com/questions/299345/how-to-enable-webgl-in-chrome-on-ubuntu)
 
 ## Installation
-Get the necessary dependencies (gcc-multilib is used to compile the SpaceNavigator drivers)
+Get the necessary dependencies
 
-    sudo apt-get install git nodejs npm ssh gcc-multilib
+    sudo apt-get install git nodejs ssh
 
 Get the latest repository versions
 

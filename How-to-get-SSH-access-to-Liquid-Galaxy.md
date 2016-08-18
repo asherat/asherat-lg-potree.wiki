@@ -11,7 +11,8 @@ Copy the ssh keys into an specific folder
     sudo chown www-data:www-data /opt/www-files
     sudo chown www-data:www-data /opt/www-files/*
 
-Include the ssh keys into the LG master node authorized keys (it will prompt for the LG password)
+**(IMPORTANT: The following steps must be repeated for every Liquid Galaxy that the server has to connect to)**  
+Include the ssh keys into the desired LG master node authorized keys (it will prompt for the LG password)
     
     ssh-copy-id [username]@[LG_IP] (For example: "ssh-copy-id lg@10.100.0.101")
 

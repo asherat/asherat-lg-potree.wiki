@@ -24,7 +24,6 @@ Get the latest repository versions
 
 Copy this repository files into peruse-a-rue  
 
-    cp /home/lg/asherat666-lg-potree/scripts/* /home/lg/asherat666-peruse-a-rue
     cp -R /home/lg/asherat666-lg-potree/nodeServer/* /home/lg/asherat666-peruse-a-rue
 
 Copy the php-interface into apache2 server
@@ -40,6 +39,10 @@ Allow access to the Server
     sudo iptables -I INPUT -p tcp --dport [PORT] -j ACCEPT  # Port by default is 8086
     sudo iptables-save
     sudo reboot
+
+(OPTIONAL) Copy the start/stop scripts
+
+    cp -R /home/lg/asherat666-lg-potree/scripts/ /home/lg/asherat666-peruse-a-rue
 
 ## Initialization (BROWSER):
 * Open http://[node_IP]

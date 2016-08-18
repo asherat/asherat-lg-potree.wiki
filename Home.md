@@ -30,15 +30,15 @@ Copy the php-interface into apache2 server
 
     sudo cp /home/lg/asherat666-lg-potree/php-interface/html/* /var/www/html
 
-[Get ssh access](How-to-get-SSH-access-to-Liquid-Galaxy)
-
-(OPTIONAL) [Compile controller drivers](SpaceNavigator-controller-drivers)
-
 Allow access to the Server
 
     sudo iptables -I INPUT -p tcp --dport [PORT] -j ACCEPT  # Port by default is 8086
     sudo iptables-save
     sudo reboot
+
+[Get ssh access to the desired LG](How-to-get-SSH-access-to-Liquid-Galaxy)
+
+(OPTIONAL) [Compile controller drivers](SpaceNavigator-controller-drivers)
 
 (OPTIONAL) Copy the start/stop scripts
 

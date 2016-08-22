@@ -36,7 +36,7 @@ Allow access to the Server
     sudo iptables-save
     sudo reboot
 
-[Get ssh access to the desired LG](How-to-get-SSH-access-to-Liquid-Galaxy)
+(**IMPORTANT**) [Get ssh access to the desired LG](How-to-get-SSH-access-to-Liquid-Galaxy). You need to repeat this step for every Liquid Galaxy that the server has to connect to
 
 (OPTIONAL) [Compile controller drivers](SpaceNavigator-controller-drivers)
 
